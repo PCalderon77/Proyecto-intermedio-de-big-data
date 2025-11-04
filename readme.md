@@ -1,3 +1,4 @@
+```
 Estructura de Carpetas
 ├── data/
 │   ├── bronze/       # Capa de datos crudos
@@ -25,3 +26,4 @@ Estructura de Carpetas
 |
 ├──.env
 └── README.md
+```
