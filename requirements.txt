@@ -1,0 +1,7 @@
+
+pandas
+sqlalchemy
+matplotlib
+google-cloud-storage
+google-oauth2
+python-dotenv

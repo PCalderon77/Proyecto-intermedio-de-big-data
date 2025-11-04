@@ -1,0 +1,15 @@
+# Directorios de dependencias o compilación
+/env
+/Logs
+
+
+# Variables de entorno o información sensible
+.env
+.env.local
+
+# Logs y archivos temporales
+
+
+# Configuraciones de IDEs (como Visual Studio Code)
+.vscode/
+
